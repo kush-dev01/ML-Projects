@@ -1,2 +1,4 @@
 # ML-Projects
-Differnt algorithm models 
+<p> Different alogorithm models </p>
+<br> 
+Author: Kumar Kushal 
